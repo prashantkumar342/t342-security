@@ -1,3 +1,5 @@
 {
-  "liveServer.settings.port": 5501
+  "liveServer.settings.port": 5501,
+  "debug.openDebug": "neverOpen",
+  "terminal.integrated.inheritEnv": false
 }
